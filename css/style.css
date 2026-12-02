@@ -1,0 +1,31 @@
+:root {
+    --site-font: "Tajawal", sans-serif;
+}
+
+html,
+body {
+    font-family: var(--site-font);
+}
+
+/* السماح بتغيير الخط حتى للعناصر التي لها Font Class */
+.font-alexandria,
+.font-tajawal,
+.font-cairo {
+    font-family: var(--site-font);
+}
+
+.portfolio-item {
+    opacity: 1;
+    transform: scale(1);
+    transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.portfolio-item.hide {
+    opacity: 0;
+    transform: scale(0.95);
+    pointer-events: none;
+}
+
+.portfolio-item[hidden] {
+    display: none !important;
+}
